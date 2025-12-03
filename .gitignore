@@ -1,0 +1,20 @@
+# Python venv
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data / storage
+data/
+storage/
+
+# Logs
+*.log
+processed_log.txt
+
+# Secrets / keys
+KEY
+
+# Random temp stuff
+New folder/
